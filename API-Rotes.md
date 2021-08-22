@@ -5,7 +5,7 @@
 
 ## HOMES
 - 'GET /api/homes' (Home Page/ Map)
-- 'GET /api/homes/:id' (Spots Page)
+- 'GET /api/homes/:id' (listed home Page)
 - 'POST /api/homes'
 - 'PUT /api/homes/:id'
 - 'DELETE /api/homes/:id'
