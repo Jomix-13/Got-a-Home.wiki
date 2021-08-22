@@ -2,9 +2,11 @@
 
 ## [API Documentation]()
 
-## [Database Schema]()
+## [Database Schema](https://github.com/Jomix-13/Got-a-Home-/wiki/Database-Schema)
 
-## [Front-End Routes]()
+## [Front-End Routes](https://github.com/Jomix-13/Got-a-Home-/wiki/Front-End-Routes)
+
+## [API Routes](https://github.com/Jomix-13/Got-a-Home-/wiki/API-Rotes)
 
 ## [MVP Features List]()
 
