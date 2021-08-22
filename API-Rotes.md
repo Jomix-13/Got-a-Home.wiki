@@ -3,7 +3,7 @@
 ## USERS
 - 'GET /api/users/:id' (Profile Page)
 
-## SPOTS
+## HOMES
 - 'GET /api/homes' (Home Page/ Map)
 - 'GET /api/homes/:id' (Spots Page)
 - 'POST /api/homes'
