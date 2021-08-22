@@ -10,6 +10,6 @@
 
 ## [MVP Features List](https://github.com/Jomix-13/Got-a-Home-/wiki/MVP-List)
 
-## [User Stories]()
+## [User Stories](https://github.com/Jomix-13/Got-a-Home-/wiki/User-Stories)
 
 ### Dev. John Wanis
