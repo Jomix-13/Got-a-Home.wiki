@@ -14,13 +14,12 @@ Got a Home?, a zillow clone
 
 6. Creating Home listing
 * Logged in users can create homes listing
-* Logged in users can edit and delete their own questions
-
+* Logged in users can edit and delete their own listed homes
 * All users can view homes listing
 
 4. questions
 * Logged in users can post questions on homes
-* Logged in users can edit and delete their own homes
+* Logged in users can edit and delete their own questions
 * All users can view questions
 
 
