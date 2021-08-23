@@ -47,7 +47,7 @@
 
 1. That user can also select a spot on the Map and be directed to that listed home page.
 
-# Spot Page
+# Listed Home Page
 ***
 
 **While I am on the listed home page**
