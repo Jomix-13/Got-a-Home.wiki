@@ -54,9 +54,9 @@
 
 1. Either as an unregistered or registered user, I can see a feed of all questions from that specific home.
 
-2. As a logged-in user, I am able to make a post to a new home listing.
+2. As a logged-in user, I am able to make a post to a new question for listed home.
 
-3. As a logged-in user, I am able to edit and delete my own home listing.
+3. As a logged-in user, I am able to edit and delete my own question for listed home.
 
 # Profile Page
 ***
